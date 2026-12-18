@@ -1,0 +1,3 @@
+timestamp_utc,input_file,reference_file,test_id,test_parameter,expected,actual,status
+2026-12-17T11:58:40+00:00,input/mismatch_spd.bin,input/synthetic_test_spd.bin,SPD-01,SPD Processing,Successful processing,[Errno 2] No such file or directory: 'input/mismatch_spd.bin',FAIL
+2026-12-17T11:58:40+00:00,input/mismatch_spd.bin,input/synthetic_test_spd.bin,OVERALL,SPD functional result,PASS,FAIL,FAIL

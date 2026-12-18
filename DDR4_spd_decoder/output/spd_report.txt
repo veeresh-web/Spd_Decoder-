@@ -1,0 +1,110 @@
+UTC: 2026-12-17T09:12:30+00:00
+Input: input/synthetic_test_spd.bin
+Reference: None
+
+=================================================================
+Q TECHNOLOGIES R&D
+DDR4 SPD DECODER REPORT
+CONFIDENTIAL - INTERNAL USE ONLY
+=================================================================
+
+GENERAL INFORMATION
+SPD Revision            : 1.1
+SPD Bytes Used          : 384
+SPD Total Bytes         : 512
+Memory Type             : DDR4 SDRAM
+Module Type             : SO-DIMM
+DRAM Density Mbit       : 16384
+Device Width            : 8
+Ranks                   : 1
+Organization            : 1Rx8
+Primary Bus Width       : 64
+Bus Extension           : 0
+Devices per Rank        : 8
+Capacity MiB            : 16384
+Capacity GiB            : 16.0
+ECC                     : Non-ECC
+Package Type            : Monolithic
+Row Address Bits        : 17
+Column Address Bits     : 10
+Bank Address Bits       : 2
+Bank Group Bits         : 2
+Thermal Sensor          : False
+MTB ps                  : 125
+FTB ps                  : 1
+Speed MT/s              : 3200
+
+TIMING INFORMATION
+CAS Latencies: [20, 22, 24]
+tCKAVGmin         :      625 ps (0.625 ns)
+tCKAVGmax         :     1600 ps (1.600 ns)
+tAA               :    13750 ps (13.750 ns)
+tRCD              :    13750 ps (13.750 ns)
+tRP               :    13750 ps (13.750 ns)
+tRAS              :    32000 ps (32.000 ns)
+tRC               :    45750 ps (45.750 ns)
+tRFC1             :   550000 ps (550.000 ns)
+tRFC2             :   350000 ps (350.000 ns)
+tRFC4             :   260000 ps (260.000 ns)
+tFAW              :    21000 ps (21.000 ns)
+tRRD_S            :     2500 ps (2.500 ns)
+tRRD_L            :     5000 ps (5.000 ns)
+tCCD_L            :     5000 ps (5.000 ns)
+tWR               :    15000 ps (15.000 ns)
+tWTR_S            :     2500 ps (2.500 ns)
+tWTR_L            :     7500 ps (7.500 ns)
+
+MANUFACTURING INFORMATION
+module_manufacturer: Micron Technology
+Raw ID: 80 2C
+Parity: PASS
+dram_manufacturer: Micron Technology
+Raw ID: 80 2C
+Parity: PASS
+Part Number: SYNTHETIC-TEST-ONLY
+Serial Number: 00000001
+Manufacturing Year: 2026
+Manufacturing Week: 50
+Location: 1
+Module Revision: 1
+DRAM Stepping: 1
+
+CRC VERIFICATION
+
+BASE_CRC
+Stored CRC: 0x09F1
+Calculated CRC: 0x09F1
+CRC Status: PASS
+
+MODULE_CRC
+Stored CRC: 0x0000
+Calculated CRC: 0x0000
+CRC Status: PASS
+
+VALIDATION REPORT
+
+SPD Status: PASS
+Target Status: PASS
+Total Errors: 0
+Total Warnings: 0
+
+=================================================================
+
+FUNCTIONAL SUMMARY
+SPD Binary Size (bytes): PASS | expected=512 | actual=512
+DDR4 Memory Type: PASS | expected=0x0C | actual=0x0C
+EEPROM Readback Comparison: NOT RUN | expected=512 identical bytes | actual=No reference supplied
+SPD Decoding: PASS | expected=Decoded dictionary | actual=Completed
+Base CRC Verification: PASS | expected=0x09F1 | actual=0x09F1
+Module CRC Verification: PASS | expected=0x0000 | actual=0x0000
+module_type: PASS | expected=SO-DIMM | actual=SO-DIMM
+density_mbit: PASS | expected=16384 | actual=16384
+device_width: PASS | expected=8 | actual=8
+ranks: PASS | expected=1 | actual=1
+bus_width: PASS | expected=64 | actual=64
+bus_extension: PASS | expected=0 | actual=0
+capacity_gib: PASS | expected=16 | actual=16.0
+speed_mts: PASS | expected=3200 | actual=3200
+SPD Validation: PASS | expected=PASS | actual=PASS
+Target Validation: PASS | expected=PASS | actual=PASS
+SPD functional result: PASS | expected=PASS | actual=PASS

@@ -1,0 +1,25 @@
+timestamp_utc,input_file,reference_file,test_id,test_parameter,expected,actual,status
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-01,SPD Binary Size (bytes),512,512,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-02,Reference Size (bytes),512,512,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-03,Total Compared Bytes,512,512,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-04,Matched Bytes,512,512,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-05,Mismatched Bytes,0,0,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-06,Mismatch Offsets,None,None,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-07,Compare 512 B,512 identical bytes,512/512 bytes matched,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-08,DDR4 Memory Type,0x0C,0x0C,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-09,SPD Decoding,Decoded dictionary,Completed,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-10,Decoded Byte Records,512,512,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-11,Byte 0-511 Coverage,All 512 consecutive offsets,Complete,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-12,Base CRC Verification,0x09F1,0x09F1,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-13,Module CRC Verification,0x0000,0x0000,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-14,module_type,SO-DIMM,SO-DIMM,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-15,density_mbit,16384,16384,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-16,device_width,8,8,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-17,ranks,1,1,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-18,bus_width,64,64,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-19,bus_extension,0,0,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-20,capacity_gib,16,16.0,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-21,speed_mts,3200,3200,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-22,SPD Validation,PASS,PASS,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,SPD-23,Target Validation,PASS,PASS,PASS
+2026-12-18T03:53:31+00:00,input/simulated_readback_spd.bin,input/synthetic_test_spd.bin,OVERALL,SPD functional result,PASS,PASS,PASS

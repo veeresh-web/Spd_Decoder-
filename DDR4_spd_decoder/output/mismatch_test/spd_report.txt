@@ -1,0 +1,14 @@
+UTC: 2026-12-17T11:58:40+00:00
+Input: input/mismatch_spd.bin
+Reference: input/synthetic_test_spd.bin
+
+SPD processing stopped: [Errno 2] No such file or directory: 'input/mismatch_spd.bin'
+
+FUNCTIONAL SUMMARY
+SPD Processing: FAIL | expected=Successful processing | actual=[Errno 2] No such file or directory: 'input/mismatch_spd.bin'
+SPD functional result: FAIL | expected=PASS | actual=FAIL
+
+512-BYTE COMPARISON DETAILS
+No valid comparison details
+
+OVERALL RESULT: FAIL

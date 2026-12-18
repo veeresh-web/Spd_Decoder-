@@ -1,0 +1,18 @@
+timestamp_utc,input_file,reference_file,test_id,test_parameter,expected,actual,status
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-01,SPD Binary Size (bytes),512,512,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-02,DDR4 Memory Type,0x0C,0x0C,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-03,EEPROM Readback Comparison,512 identical bytes,No reference supplied,NOT RUN
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-04,SPD Decoding,Decoded dictionary,Completed,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-05,Base CRC Verification,0x09F1,0x09F1,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-06,Module CRC Verification,0x0000,0x0000,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-07,module_type,SO-DIMM,SO-DIMM,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-08,density_mbit,16384,16384,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-09,device_width,8,8,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-10,ranks,1,1,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-11,bus_width,64,64,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-12,bus_extension,0,0,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-13,capacity_gib,16,16.0,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-14,speed_mts,3200,3200,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-15,SPD Validation,PASS,PASS,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,SPD-16,Target Validation,PASS,PASS,PASS
+2026-12-17T09:12:30+00:00,input/synthetic_test_spd.bin,,OVERALL,SPD functional result,PASS,PASS,PASS

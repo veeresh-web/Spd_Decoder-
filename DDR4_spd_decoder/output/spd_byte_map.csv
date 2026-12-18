@@ -1,0 +1,513 @@
+offset,hex,binary,decimal,field,category,block,declared_used
+0,0x23,00100011,35,SPD size,defined,0,True
+1,0x11,00010001,17,SPD revision,defined,0,True
+2,0x0C,00001100,12,Memory technology,defined,0,True
+3,0x03,00000011,3,Module type,defined,0,True
+4,0x86,10000110,134,Density and banks,defined,0,True
+5,0x29,00101001,41,Row and column addressing,defined,0,True
+6,0x00,00000000,0,Primary SDRAM package,defined,0,True
+7,0x00,00000000,0,Activate limits,defined,0,True
+8,0x00,00000000,0,Reserved thermal options,reserved,0,True
+9,0x00,00000000,0,Repair features,defined,0,True
+10,0x00,00000000,0,Secondary SDRAM package,defined,0,True
+11,0x03,00000011,3,Voltage support,defined,0,True
+12,0x01,00000001,1,Module organization,defined,0,True
+13,0x03,00000011,3,Bus width,defined,0,True
+14,0x00,00000000,0,Thermal sensor,defined,0,True
+15,0x00,00000000,0,Extended module type,defined,0,True
+16,0x00,00000000,0,Reserved,reserved,0,True
+17,0x00,00000000,0,Timebase,defined,0,True
+18,0x05,00000101,5,tCKAVGmin MTB,defined,0,True
+19,0x0D,00001101,13,tCKAVGmax MTB,defined,0,True
+20,0x00,00000000,0,CAS bitmap 0,defined,0,True
+21,0xA0,10100000,160,CAS bitmap 1,defined,0,True
+22,0x02,00000010,2,CAS bitmap 2,defined,0,True
+23,0x00,00000000,0,CAS bitmap 3 and range,defined,0,True
+24,0x6E,01101110,110,tAA MTB,defined,0,True
+25,0x6E,01101110,110,tRCD MTB,defined,0,True
+26,0x6E,01101110,110,tRP MTB,defined,0,True
+27,0x11,00010001,17,tRAS and tRC high bits,defined,0,True
+28,0x00,00000000,0,tRAS low byte,defined,0,True
+29,0x6E,01101110,110,tRC low byte,defined,0,True
+30,0x30,00110000,48,tRFC1 low byte,defined,0,True
+31,0x11,00010001,17,tRFC1 high byte,defined,0,True
+32,0xF0,11110000,240,tRFC2 low byte,defined,0,True
+33,0x0A,00001010,10,tRFC2 high byte,defined,0,True
+34,0x20,00100000,32,tRFC4 low byte,defined,0,True
+35,0x08,00001000,8,tRFC4 high byte,defined,0,True
+36,0x00,00000000,0,tFAW high bits,defined,0,True
+37,0xA8,10101000,168,tFAW low byte,defined,0,True
+38,0x14,00010100,20,tRRD_S MTB,defined,0,True
+39,0x28,00101000,40,tRRD_L MTB,defined,0,True
+40,0x28,00101000,40,tCCD_L MTB,defined,0,True
+41,0x00,00000000,0,tWR high bits,defined,0,True
+42,0x78,01111000,120,tWR low byte,defined,0,True
+43,0x00,00000000,0,tWTR high bits,defined,0,True
+44,0x14,00010100,20,tWTR_S low byte,defined,0,True
+45,0x3C,00111100,60,tWTR_L low byte,defined,0,True
+46,0x00,00000000,0,Reserved base configuration,reserved,0,True
+47,0x00,00000000,0,Reserved base configuration,reserved,0,True
+48,0x00,00000000,0,Reserved base configuration,reserved,0,True
+49,0x00,00000000,0,Reserved base configuration,reserved,0,True
+50,0x00,00000000,0,Reserved base configuration,reserved,0,True
+51,0x00,00000000,0,Reserved base configuration,reserved,0,True
+52,0x00,00000000,0,Reserved base configuration,reserved,0,True
+53,0x00,00000000,0,Reserved base configuration,reserved,0,True
+54,0x00,00000000,0,Reserved base configuration,reserved,0,True
+55,0x00,00000000,0,Reserved base configuration,reserved,0,True
+56,0x00,00000000,0,Reserved base configuration,reserved,0,True
+57,0x00,00000000,0,Reserved base configuration,reserved,0,True
+58,0x00,00000000,0,Reserved base configuration,reserved,0,True
+59,0x00,00000000,0,Reserved base configuration,reserved,0,True
+60,0x00,00000000,0,Connector mapping DQ0-3,defined,0,True
+61,0x00,00000000,0,Connector mapping DQ4-7,defined,0,True
+62,0x00,00000000,0,Connector mapping DQ8-11,defined,0,True
+63,0x00,00000000,0,Connector mapping DQ12-15,defined,0,True
+64,0x00,00000000,0,Connector mapping DQ16-19,defined,0,True
+65,0x00,00000000,0,Connector mapping DQ20-23,defined,0,True
+66,0x00,00000000,0,Connector mapping DQ24-27,defined,0,True
+67,0x00,00000000,0,Connector mapping DQ28-31,defined,0,True
+68,0x00,00000000,0,Connector mapping CB0-3,defined,0,True
+69,0x00,00000000,0,Connector mapping CB4-7,defined,0,True
+70,0x00,00000000,0,Connector mapping DQ32-35,defined,0,True
+71,0x00,00000000,0,Connector mapping DQ36-39,defined,0,True
+72,0x00,00000000,0,Connector mapping DQ40-43,defined,0,True
+73,0x00,00000000,0,Connector mapping DQ44-47,defined,0,True
+74,0x00,00000000,0,Connector mapping DQ48-51,defined,0,True
+75,0x00,00000000,0,Connector mapping DQ52-55,defined,0,True
+76,0x00,00000000,0,Connector mapping DQ56-59,defined,0,True
+77,0x00,00000000,0,Connector mapping DQ60-63,defined,0,True
+78,0x00,00000000,0,Reserved base configuration,reserved,0,True
+79,0x00,00000000,0,Reserved base configuration,reserved,0,True
+80,0x00,00000000,0,Reserved base configuration,reserved,0,True
+81,0x00,00000000,0,Reserved base configuration,reserved,0,True
+82,0x00,00000000,0,Reserved base configuration,reserved,0,True
+83,0x00,00000000,0,Reserved base configuration,reserved,0,True
+84,0x00,00000000,0,Reserved base configuration,reserved,0,True
+85,0x00,00000000,0,Reserved base configuration,reserved,0,True
+86,0x00,00000000,0,Reserved base configuration,reserved,0,True
+87,0x00,00000000,0,Reserved base configuration,reserved,0,True
+88,0x00,00000000,0,Reserved base configuration,reserved,0,True
+89,0x00,00000000,0,Reserved base configuration,reserved,0,True
+90,0x00,00000000,0,Reserved base configuration,reserved,0,True
+91,0x00,00000000,0,Reserved base configuration,reserved,0,True
+92,0x00,00000000,0,Reserved base configuration,reserved,0,True
+93,0x00,00000000,0,Reserved base configuration,reserved,0,True
+94,0x00,00000000,0,Reserved base configuration,reserved,0,True
+95,0x00,00000000,0,Reserved base configuration,reserved,0,True
+96,0x00,00000000,0,Reserved base configuration,reserved,0,True
+97,0x00,00000000,0,Reserved base configuration,reserved,0,True
+98,0x00,00000000,0,Reserved base configuration,reserved,0,True
+99,0x00,00000000,0,Reserved base configuration,reserved,0,True
+100,0x00,00000000,0,Reserved base configuration,reserved,0,True
+101,0x00,00000000,0,Reserved base configuration,reserved,0,True
+102,0x00,00000000,0,Reserved base configuration,reserved,0,True
+103,0x00,00000000,0,Reserved base configuration,reserved,0,True
+104,0x00,00000000,0,Reserved base configuration,reserved,0,True
+105,0x00,00000000,0,Reserved base configuration,reserved,0,True
+106,0x00,00000000,0,Reserved base configuration,reserved,0,True
+107,0x00,00000000,0,Reserved base configuration,reserved,0,True
+108,0x00,00000000,0,Reserved base configuration,reserved,0,True
+109,0x00,00000000,0,Reserved base configuration,reserved,0,True
+110,0x00,00000000,0,Reserved base configuration,reserved,0,True
+111,0x00,00000000,0,Reserved base configuration,reserved,0,True
+112,0x00,00000000,0,Reserved base configuration,reserved,0,True
+113,0x00,00000000,0,Reserved base configuration,reserved,0,True
+114,0x00,00000000,0,Reserved base configuration,reserved,0,True
+115,0x00,00000000,0,Reserved base configuration,reserved,0,True
+116,0x00,00000000,0,Reserved base configuration,reserved,0,True
+117,0x00,00000000,0,tCCD_L fine timing offset,defined,0,True
+118,0x00,00000000,0,tRRD_L fine timing offset,defined,0,True
+119,0x00,00000000,0,tRRD_S fine timing offset,defined,0,True
+120,0x00,00000000,0,tRC fine timing offset,defined,0,True
+121,0x00,00000000,0,tRP fine timing offset,defined,0,True
+122,0x00,00000000,0,tRCD fine timing offset,defined,0,True
+123,0x00,00000000,0,tAA fine timing offset,defined,0,True
+124,0xE7,11100111,231,tCKAVGmax fine timing offset,defined,0,True
+125,0x00,00000000,0,tCKAVGmin fine timing offset,defined,0,True
+126,0xF1,11110001,241,Base CRC LSB,defined,0,True
+127,0x09,00001001,9,Base CRC MSB,defined,0,True
+128,0x00,00000000,0,Module height and raw card extension,defined,1,True
+129,0x00,00000000,0,Module thickness,defined,1,True
+130,0x00,00000000,0,Reference raw card,defined,1,True
+131,0x00,00000000,0,Rank 1 address mapping,defined,1,True
+132,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+133,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+134,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+135,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+136,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+137,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+138,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+139,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+140,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+141,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+142,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+143,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+144,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+145,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+146,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+147,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+148,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+149,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+150,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+151,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+152,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+153,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+154,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+155,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+156,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+157,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+158,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+159,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+160,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+161,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+162,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+163,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+164,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+165,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+166,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+167,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+168,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+169,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+170,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+171,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+172,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+173,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+174,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+175,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+176,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+177,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+178,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+179,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+180,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+181,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+182,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+183,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+184,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+185,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+186,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+187,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+188,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+189,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+190,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+191,0x00,00000000,0,Reserved unbuffered module area,reserved,1,True
+192,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+193,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+194,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+195,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+196,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+197,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+198,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+199,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+200,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+201,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+202,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+203,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+204,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+205,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+206,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+207,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+208,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+209,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+210,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+211,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+212,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+213,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+214,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+215,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+216,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+217,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+218,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+219,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+220,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+221,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+222,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+223,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+224,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+225,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+226,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+227,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+228,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+229,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+230,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+231,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+232,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+233,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+234,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+235,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+236,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+237,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+238,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+239,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+240,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+241,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+242,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+243,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+244,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+245,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+246,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+247,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+248,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+249,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+250,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+251,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+252,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+253,0x00,00000000,0,Unused hybrid module area,reserved,1,True
+254,0x00,00000000,0,Module CRC LSB,defined,1,True
+255,0x00,00000000,0,Module CRC MSB,defined,1,True
+256,0x00,00000000,0,Unused extended functions,reserved,2,True
+257,0x00,00000000,0,Unused extended functions,reserved,2,True
+258,0x00,00000000,0,Unused extended functions,reserved,2,True
+259,0x00,00000000,0,Unused extended functions,reserved,2,True
+260,0x00,00000000,0,Unused extended functions,reserved,2,True
+261,0x00,00000000,0,Unused extended functions,reserved,2,True
+262,0x00,00000000,0,Unused extended functions,reserved,2,True
+263,0x00,00000000,0,Unused extended functions,reserved,2,True
+264,0x00,00000000,0,Unused extended functions,reserved,2,True
+265,0x00,00000000,0,Unused extended functions,reserved,2,True
+266,0x00,00000000,0,Unused extended functions,reserved,2,True
+267,0x00,00000000,0,Unused extended functions,reserved,2,True
+268,0x00,00000000,0,Unused extended functions,reserved,2,True
+269,0x00,00000000,0,Unused extended functions,reserved,2,True
+270,0x00,00000000,0,Unused extended functions,reserved,2,True
+271,0x00,00000000,0,Unused extended functions,reserved,2,True
+272,0x00,00000000,0,Unused extended functions,reserved,2,True
+273,0x00,00000000,0,Unused extended functions,reserved,2,True
+274,0x00,00000000,0,Unused extended functions,reserved,2,True
+275,0x00,00000000,0,Unused extended functions,reserved,2,True
+276,0x00,00000000,0,Unused extended functions,reserved,2,True
+277,0x00,00000000,0,Unused extended functions,reserved,2,True
+278,0x00,00000000,0,Unused extended functions,reserved,2,True
+279,0x00,00000000,0,Unused extended functions,reserved,2,True
+280,0x00,00000000,0,Unused extended functions,reserved,2,True
+281,0x00,00000000,0,Unused extended functions,reserved,2,True
+282,0x00,00000000,0,Unused extended functions,reserved,2,True
+283,0x00,00000000,0,Unused extended functions,reserved,2,True
+284,0x00,00000000,0,Unused extended functions,reserved,2,True
+285,0x00,00000000,0,Unused extended functions,reserved,2,True
+286,0x00,00000000,0,Unused extended functions,reserved,2,True
+287,0x00,00000000,0,Unused extended functions,reserved,2,True
+288,0x00,00000000,0,Unused extended functions,reserved,2,True
+289,0x00,00000000,0,Unused extended functions,reserved,2,True
+290,0x00,00000000,0,Unused extended functions,reserved,2,True
+291,0x00,00000000,0,Unused extended functions,reserved,2,True
+292,0x00,00000000,0,Unused extended functions,reserved,2,True
+293,0x00,00000000,0,Unused extended functions,reserved,2,True
+294,0x00,00000000,0,Unused extended functions,reserved,2,True
+295,0x00,00000000,0,Unused extended functions,reserved,2,True
+296,0x00,00000000,0,Unused extended functions,reserved,2,True
+297,0x00,00000000,0,Unused extended functions,reserved,2,True
+298,0x00,00000000,0,Unused extended functions,reserved,2,True
+299,0x00,00000000,0,Unused extended functions,reserved,2,True
+300,0x00,00000000,0,Unused extended functions,reserved,2,True
+301,0x00,00000000,0,Unused extended functions,reserved,2,True
+302,0x00,00000000,0,Unused extended functions,reserved,2,True
+303,0x00,00000000,0,Unused extended functions,reserved,2,True
+304,0x00,00000000,0,Unused extended functions,reserved,2,True
+305,0x00,00000000,0,Unused extended functions,reserved,2,True
+306,0x00,00000000,0,Unused extended functions,reserved,2,True
+307,0x00,00000000,0,Unused extended functions,reserved,2,True
+308,0x00,00000000,0,Unused extended functions,reserved,2,True
+309,0x00,00000000,0,Unused extended functions,reserved,2,True
+310,0x00,00000000,0,Unused extended functions,reserved,2,True
+311,0x00,00000000,0,Unused extended functions,reserved,2,True
+312,0x00,00000000,0,Unused extended functions,reserved,2,True
+313,0x00,00000000,0,Unused extended functions,reserved,2,True
+314,0x00,00000000,0,Unused extended functions,reserved,2,True
+315,0x00,00000000,0,Unused extended functions,reserved,2,True
+316,0x00,00000000,0,Unused extended functions,reserved,2,True
+317,0x00,00000000,0,Unused extended functions,reserved,2,True
+318,0x00,00000000,0,Unused extended functions,reserved,2,True
+319,0x00,00000000,0,Unused extended functions,reserved,2,True
+320,0x80,10000000,128,Module manufacturer ID LSB,defined,2,True
+321,0x2C,00101100,44,Module manufacturer ID MSB,defined,2,True
+322,0x01,00000001,1,Manufacturing location,defined,2,True
+323,0x26,00100110,38,Manufacturing year BCD,defined,2,True
+324,0x50,01010000,80,Manufacturing week BCD,defined,2,True
+325,0x00,00000000,0,Module serial number,defined,2,True
+326,0x00,00000000,0,Module serial number,defined,2,True
+327,0x00,00000000,0,Module serial number,defined,2,True
+328,0x01,00000001,1,Module serial number,defined,2,True
+329,0x53,01010011,83,ASCII module part number,defined,2,True
+330,0x59,01011001,89,ASCII module part number,defined,2,True
+331,0x4E,01001110,78,ASCII module part number,defined,2,True
+332,0x54,01010100,84,ASCII module part number,defined,2,True
+333,0x48,01001000,72,ASCII module part number,defined,2,True
+334,0x45,01000101,69,ASCII module part number,defined,2,True
+335,0x54,01010100,84,ASCII module part number,defined,2,True
+336,0x49,01001001,73,ASCII module part number,defined,2,True
+337,0x43,01000011,67,ASCII module part number,defined,2,True
+338,0x2D,00101101,45,ASCII module part number,defined,2,True
+339,0x54,01010100,84,ASCII module part number,defined,2,True
+340,0x45,01000101,69,ASCII module part number,defined,2,True
+341,0x53,01010011,83,ASCII module part number,defined,2,True
+342,0x54,01010100,84,ASCII module part number,defined,2,True
+343,0x2D,00101101,45,ASCII module part number,defined,2,True
+344,0x4F,01001111,79,ASCII module part number,defined,2,True
+345,0x4E,01001110,78,ASCII module part number,defined,2,True
+346,0x4C,01001100,76,ASCII module part number,defined,2,True
+347,0x59,01011001,89,ASCII module part number,defined,2,True
+348,0x20,00100000,32,ASCII module part number,defined,2,True
+349,0x01,00000001,1,Module revision,defined,2,True
+350,0x80,10000000,128,DRAM manufacturer ID LSB,defined,2,True
+351,0x2C,00101100,44,DRAM manufacturer ID MSB,defined,2,True
+352,0x01,00000001,1,DRAM stepping,defined,2,True
+353,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+354,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+355,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+356,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+357,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+358,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+359,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+360,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+361,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+362,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+363,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+364,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+365,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+366,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+367,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+368,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+369,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+370,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+371,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+372,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+373,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+374,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+375,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+376,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+377,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+378,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+379,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+380,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+381,0x00,00000000,0,Manufacturer specific data,proprietary,2,True
+382,0x00,00000000,0,Reserved manufacturing data,reserved,2,True
+383,0x00,00000000,0,Reserved manufacturing data,reserved,2,True
+384,0x00,00000000,0,End user data,user,3,False
+385,0x00,00000000,0,End user data,user,3,False
+386,0x00,00000000,0,End user data,user,3,False
+387,0x00,00000000,0,End user data,user,3,False
+388,0x00,00000000,0,End user data,user,3,False
+389,0x00,00000000,0,End user data,user,3,False
+390,0x00,00000000,0,End user data,user,3,False
+391,0x00,00000000,0,End user data,user,3,False
+392,0x00,00000000,0,End user data,user,3,False
+393,0x00,00000000,0,End user data,user,3,False
+394,0x00,00000000,0,End user data,user,3,False
+395,0x00,00000000,0,End user data,user,3,False
+396,0x00,00000000,0,End user data,user,3,False
+397,0x00,00000000,0,End user data,user,3,False
+398,0x00,00000000,0,End user data,user,3,False
+399,0x00,00000000,0,End user data,user,3,False
+400,0x00,00000000,0,End user data,user,3,False
+401,0x00,00000000,0,End user data,user,3,False
+402,0x00,00000000,0,End user data,user,3,False
+403,0x00,00000000,0,End user data,user,3,False
+404,0x00,00000000,0,End user data,user,3,False
+405,0x00,00000000,0,End user data,user,3,False
+406,0x00,00000000,0,End user data,user,3,False
+407,0x00,00000000,0,End user data,user,3,False
+408,0x00,00000000,0,End user data,user,3,False
+409,0x00,00000000,0,End user data,user,3,False
+410,0x00,00000000,0,End user data,user,3,False
+411,0x00,00000000,0,End user data,user,3,False
+412,0x00,00000000,0,End user data,user,3,False
+413,0x00,00000000,0,End user data,user,3,False
+414,0x00,00000000,0,End user data,user,3,False
+415,0x00,00000000,0,End user data,user,3,False
+416,0x00,00000000,0,End user data,user,3,False
+417,0x00,00000000,0,End user data,user,3,False
+418,0x00,00000000,0,End user data,user,3,False
+419,0x00,00000000,0,End user data,user,3,False
+420,0x00,00000000,0,End user data,user,3,False
+421,0x00,00000000,0,End user data,user,3,False
+422,0x00,00000000,0,End user data,user,3,False
+423,0x00,00000000,0,End user data,user,3,False
+424,0x00,00000000,0,End user data,user,3,False
+425,0x00,00000000,0,End user data,user,3,False
+426,0x00,00000000,0,End user data,user,3,False
+427,0x00,00000000,0,End user data,user,3,False
+428,0x00,00000000,0,End user data,user,3,False
+429,0x00,00000000,0,End user data,user,3,False
+430,0x00,00000000,0,End user data,user,3,False
+431,0x00,00000000,0,End user data,user,3,False
+432,0x00,00000000,0,End user data,user,3,False
+433,0x00,00000000,0,End user data,user,3,False
+434,0x00,00000000,0,End user data,user,3,False
+435,0x00,00000000,0,End user data,user,3,False
+436,0x00,00000000,0,End user data,user,3,False
+437,0x00,00000000,0,End user data,user,3,False
+438,0x00,00000000,0,End user data,user,3,False
+439,0x00,00000000,0,End user data,user,3,False
+440,0x00,00000000,0,End user data,user,3,False
+441,0x00,00000000,0,End user data,user,3,False
+442,0x00,00000000,0,End user data,user,3,False
+443,0x00,00000000,0,End user data,user,3,False
+444,0x00,00000000,0,End user data,user,3,False
+445,0x00,00000000,0,End user data,user,3,False
+446,0x00,00000000,0,End user data,user,3,False
+447,0x00,00000000,0,End user data,user,3,False
+448,0x00,00000000,0,End user data,user,3,False
+449,0x00,00000000,0,End user data,user,3,False
+450,0x00,00000000,0,End user data,user,3,False
+451,0x00,00000000,0,End user data,user,3,False
+452,0x00,00000000,0,End user data,user,3,False
+453,0x00,00000000,0,End user data,user,3,False
+454,0x00,00000000,0,End user data,user,3,False
+455,0x00,00000000,0,End user data,user,3,False
+456,0x00,00000000,0,End user data,user,3,False
+457,0x00,00000000,0,End user data,user,3,False
+458,0x00,00000000,0,End user data,user,3,False
+459,0x00,00000000,0,End user data,user,3,False
+460,0x00,00000000,0,End user data,user,3,False
+461,0x00,00000000,0,End user data,user,3,False
+462,0x00,00000000,0,End user data,user,3,False
+463,0x00,00000000,0,End user data,user,3,False
+464,0x00,00000000,0,End user data,user,3,False
+465,0x00,00000000,0,End user data,user,3,False
+466,0x00,00000000,0,End user data,user,3,False
+467,0x00,00000000,0,End user data,user,3,False
+468,0x00,00000000,0,End user data,user,3,False
+469,0x00,00000000,0,End user data,user,3,False
+470,0x00,00000000,0,End user data,user,3,False
+471,0x00,00000000,0,End user data,user,3,False
+472,0x00,00000000,0,End user data,user,3,False
+473,0x00,00000000,0,End user data,user,3,False
+474,0x00,00000000,0,End user data,user,3,False
+475,0x00,00000000,0,End user data,user,3,False
+476,0x00,00000000,0,End user data,user,3,False
+477,0x00,00000000,0,End user data,user,3,False
+478,0x00,00000000,0,End user data,user,3,False
+479,0x00,00000000,0,End user data,user,3,False
+480,0x00,00000000,0,End user data,user,3,False
+481,0x00,00000000,0,End user data,user,3,False
+482,0x00,00000000,0,End user data,user,3,False
+483,0x00,00000000,0,End user data,user,3,False
+484,0x00,00000000,0,End user data,user,3,False
+485,0x00,00000000,0,End user data,user,3,False
+486,0x00,00000000,0,End user data,user,3,False
+487,0x00,00000000,0,End user data,user,3,False
+488,0x00,00000000,0,End user data,user,3,False
+489,0x00,00000000,0,End user data,user,3,False
+490,0x00,00000000,0,End user data,user,3,False
+491,0x00,00000000,0,End user data,user,3,False
+492,0x00,00000000,0,End user data,user,3,False
+493,0x00,00000000,0,End user data,user,3,False
+494,0x00,00000000,0,End user data,user,3,False
+495,0x00,00000000,0,End user data,user,3,False
+496,0x00,00000000,0,End user data,user,3,False
+497,0x00,00000000,0,End user data,user,3,False
+498,0x00,00000000,0,End user data,user,3,False
+499,0x00,00000000,0,End user data,user,3,False
+500,0x00,00000000,0,End user data,user,3,False
+501,0x00,00000000,0,End user data,user,3,False
+502,0x00,00000000,0,End user data,user,3,False
+503,0x00,00000000,0,End user data,user,3,False
+504,0x00,00000000,0,End user data,user,3,False
+505,0x00,00000000,0,End user data,user,3,False
+506,0x00,00000000,0,End user data,user,3,False
+507,0x00,00000000,0,End user data,user,3,False
+508,0x00,00000000,0,End user data,user,3,False
+509,0x00,00000000,0,End user data,user,3,False
+510,0x00,00000000,0,End user data,user,3,False
+511,0x00,00000000,0,End user data,user,3,False
